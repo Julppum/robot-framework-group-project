@@ -20,6 +20,16 @@ Add Backpack To Cart
     Click    id=add-to-cart-sauce-labs-backpack
 
 *** Test Cases ***
+
+TC-04 Product Sorting
+    Login To Swag Labs
+
+    Select Options By    css=.product_sort_container    value    hilo
+
+    ${firstPrice}=    Get Text    xpath=(//div[@class="inventory_item_price"])[1]
+
+    Log    First price after sorting: ${firstPrice}    
+
 TC-05 Add Product To Cart
     Login To Swag Labs
 
@@ -37,3 +47,4 @@ TC-06 Remove Product From Cart
     Click    id=remove-sauce-labs-backpack
 
     Get Element Count    css=.shopping_cart_badge    ==    0
+
