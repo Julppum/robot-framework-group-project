@@ -1,49 +1,95 @@
-{"level":"info","time":"2026-11-28T15:04:55.206Z","seq":1,"component":"browser-library","msg":"Listening on 127.0.0.1:22878"}
-{"level":"info","time":"2026-11-28T15:04:55.286Z","seq":2,"component":"browser-library","event_kind":"grpc","action":"newBrowser","status":"started"}
-{"level":"info","time":"2026-11-28T15:04:58.919Z","seq":3,"component":"browser-library","msg":"Adding browser to stack: chromium, version: 159.0.8154.6"}
-{"level":"info","time":"2026-11-28T15:04:58.924Z","seq":4,"component":"browser-library","msg":"Adding 0 contexts to browser"}
-{"level":"info","time":"2026-11-28T15:04:58.926Z","seq":5,"component":"browser-library","event_kind":"grpc","action":"newBrowser","status":"succeeded"}
-{"level":"info","time":"2026-11-28T15:04:58.974Z","seq":6,"component":"browser-library","event_kind":"grpc","action":"newPage","status":"started"}
-{"level":"info","time":"2026-11-28T15:04:58.976Z","seq":7,"component":"browser-library","msg":"currentBrowser: {\"_contextStack\":[],\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@6bbb494f844799564c51b48a685207c5\"},\"name\":\"chromium\",\"id\":\"browser=8b6dcd0a-cde6-4265-b09e-d607f76cae25\",\"headless\":true}"}
-{"level":"info","time":"2026-11-28T15:04:59.004Z","seq":8,"component":"browser-library","msg":"Setting default timeout for context context=5174c15e-f3c7-41e1-9413-8eab5bb2d2b3 to 10000"}
-{"level":"info","time":"2026-11-28T15:04:59.005Z","seq":9,"component":"browser-library","msg":"Changed active context: context=5174c15e-f3c7-41e1-9413-8eab5bb2d2b3"}
-{"level":"info","time":"2026-11-28T15:04:59.305Z","seq":10,"component":"browser-library","msg":"Video path: undefined"}
-{"level":"info","time":"2026-11-28T15:04:59.305Z","seq":11,"component":"browser-library","msg":"Changed active page"}
-{"level":"info","time":"2026-11-28T15:05:02.560Z","seq":12,"component":"browser-library","event_kind":"grpc","action":"newPage","status":"succeeded"}
-{"level":"info","time":"2026-11-28T15:05:02.569Z","seq":13,"component":"browser-library","event_kind":"grpc","action":"fillText","status":"started"}
-{"level":"info","time":"2026-11-28T15:05:02.571Z","seq":14,"component":"browser-library","msg":"Strict mode is enabled, find Locator with id=user-name in page."}
-{"level":"info","time":"2026-11-28T15:05:02.813Z","seq":15,"component":"browser-library","event_kind":"grpc","action":"fillText","status":"succeeded"}
-{"level":"info","time":"2026-11-28T15:05:02.826Z","seq":16,"component":"browser-library","event_kind":"grpc","action":"fillText","status":"started"}
-{"level":"info","time":"2026-11-28T15:05:02.826Z","seq":17,"component":"browser-library","msg":"Strict mode is enabled, find Locator with id=password in page."}
-{"level":"info","time":"2026-11-28T15:05:02.866Z","seq":18,"component":"browser-library","event_kind":"grpc","action":"fillText","status":"succeeded"}
-{"level":"info","time":"2026-11-28T15:05:02.877Z","seq":19,"component":"browser-library","event_kind":"grpc","action":"click","status":"started"}
-{"level":"info","time":"2026-11-28T15:05:02.878Z","seq":20,"component":"browser-library","msg":"Strict mode is enabled, find Locator with id=login-button in page."}
-{"level":"info","time":"2026-11-28T15:05:03.029Z","seq":21,"component":"browser-library","event_kind":"grpc","action":"click","status":"succeeded"}
-{"level":"info","time":"2026-11-28T15:05:03.047Z","seq":22,"component":"browser-library","event_kind":"grpc","action":"click","status":"started"}
-{"level":"info","time":"2026-11-28T15:05:03.047Z","seq":23,"component":"browser-library","msg":"Strict mode is enabled, find Locator with id=add-to-cart-sauce-labs-backpack in page."}
-{"level":"info","time":"2026-11-28T15:05:03.291Z","seq":24,"component":"browser-library","event_kind":"grpc","action":"click","status":"succeeded"}
-{"level":"info","time":"2026-11-28T15:05:03.304Z","seq":25,"component":"browser-library","event_kind":"grpc","action":"getText","status":"started"}
-{"level":"info","time":"2026-11-28T15:05:03.305Z","seq":26,"component":"browser-library","msg":"Strict mode is enabled, find Locator with css=.shopping_cart_badge in page."}
-{"level":"info","time":"2026-11-28T15:05:03.305Z","seq":27,"component":"browser-library","msg":"Getting text content with text type ROBOT_FRAMEWORK_BROWSER_NO_SET"}
-{"level":"info","time":"2026-11-28T15:05:03.306Z","seq":28,"component":"browser-library","msg":"Getting text content without text type"}
-{"level":"info","time":"2026-11-28T15:05:03.389Z","seq":29,"component":"browser-library","msg":"Locator was not an <input> or <textarea> element, falling back to innerText."}
-{"level":"info","time":"2026-11-28T15:05:03.397Z","seq":30,"component":"browser-library","msg":"Retrieved text for element css=.shopping_cart_badge containing '[\"1\"]' with text type ROBOT_FRAMEWORK_BROWSER_NO_SET"}
-{"level":"info","time":"2026-11-28T15:05:03.397Z","seq":31,"component":"browser-library","event_kind":"grpc","action":"getText","status":"succeeded"}
-{"level":"info","time":"2026-11-28T15:05:03.421Z","seq":32,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"started"}
-{"level":"info","time":"2026-11-28T15:05:03.427Z","seq":33,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"succeeded"}
-{"level":"info","time":"2026-11-28T15:05:03.436Z","seq":34,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"started"}
-{"level":"info","time":"2026-11-28T15:05:03.437Z","seq":35,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"succeeded"}
-{"level":"info","time":"2026-11-28T15:05:03.446Z","seq":36,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"started"}
-{"level":"info","time":"2026-11-28T15:05:03.447Z","seq":37,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"succeeded"}
-{"level":"info","time":"2026-11-28T15:05:03.455Z","seq":38,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"started"}
-{"level":"info","time":"2026-11-28T15:05:03.456Z","seq":39,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"succeeded"}
-{"level":"info","time":"2026-11-28T15:05:03.461Z","seq":40,"suite_id":"s1","suite_name":"Cart","component":"browser-library","msg":"Changed active context: context=5174c15e-f3c7-41e1-9413-8eab5bb2d2b3"}
-{"level":"info","time":"2026-11-28T15:05:03.461Z","seq":41,"suite_id":"s1","suite_name":"Cart","component":"browser-library","msg":"Changing current active page: page=d175dce6-611c-42bd-8263-cfbdf0d836b1"}
-{"level":"info","time":"2026-11-28T15:05:03.461Z","seq":42,"suite_id":"s1","suite_name":"Cart","component":"browser-library","msg":"Changed active page"}
-{"level":"info","time":"2026-11-28T15:05:03.470Z","seq":43,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"closeContext","status":"started"}
-{"level":"info","time":"2026-11-28T15:05:03.483Z","seq":44,"suite_id":"s1","suite_name":"Cart","component":"browser-library","msg":"Removed page=a342202b-f8d4-4f05-a95e-a59015caed41 from context=5174c15e-f3c7-41e1-9413-8eab5bb2d2b3 page stack"}
-{"level":"info","time":"2026-11-28T15:05:03.496Z","seq":45,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"closeContext","status":"succeeded"}
-{"level":"info","time":"2026-11-28T15:05:03.523Z","seq":46,"component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"started"}
-{"level":"info","time":"2026-11-28T15:05:03.524Z","seq":47,"component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"succeeded"}
-{"level":"info","time":"2026-11-28T15:05:03.754Z","seq":48,"component":"browser-library","event_kind":"grpc","action":"closeAllBrowsers","status":"started"}
-{"level":"info","time":"2026-11-28T15:05:04.014Z","seq":49,"component":"browser-library","event_kind":"grpc","action":"closeAllBrowsers","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:10.457Z","seq":1,"component":"browser-library","msg":"Listening on 127.0.0.1:32796"}
+{"level":"info","time":"2026-11-28T15:08:10.598Z","seq":2,"component":"browser-library","event_kind":"grpc","action":"newBrowser","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:10.908Z","seq":3,"component":"browser-library","msg":"Adding browser to stack: chromium, version: 159.0.8154.6"}
+{"level":"info","time":"2026-11-28T15:08:10.909Z","seq":4,"component":"browser-library","msg":"Adding 0 contexts to browser"}
+{"level":"info","time":"2026-11-28T15:08:10.910Z","seq":5,"component":"browser-library","event_kind":"grpc","action":"newBrowser","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:10.929Z","seq":6,"component":"browser-library","event_kind":"grpc","action":"newPage","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:10.930Z","seq":7,"component":"browser-library","msg":"currentBrowser: {\"_contextStack\":[],\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@8c14b2b519342bd424c09ec0cc10617b\"},\"name\":\"chromium\",\"id\":\"browser=4d41b656-7b38-475e-9ef2-86161cedbbcc\",\"headless\":true}"}
+{"level":"info","time":"2026-11-28T15:08:10.953Z","seq":8,"component":"browser-library","msg":"Setting default timeout for context context=181eb5ea-3871-49fe-9925-30de535e27f3 to 10000"}
+{"level":"info","time":"2026-11-28T15:08:10.954Z","seq":9,"component":"browser-library","msg":"Changed active context: context=181eb5ea-3871-49fe-9925-30de535e27f3"}
+{"level":"info","time":"2026-11-28T15:08:11.186Z","seq":10,"component":"browser-library","msg":"Video path: undefined"}
+{"level":"info","time":"2026-11-28T15:08:11.186Z","seq":11,"component":"browser-library","msg":"Changed active page"}
+{"level":"info","time":"2026-11-28T15:08:11.552Z","seq":12,"component":"browser-library","event_kind":"grpc","action":"newPage","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:11.564Z","seq":13,"component":"browser-library","event_kind":"grpc","action":"fillText","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:11.565Z","seq":14,"component":"browser-library","msg":"Strict mode is enabled, find Locator with id=user-name in page."}
+{"level":"info","time":"2026-11-28T15:08:11.717Z","seq":15,"component":"browser-library","event_kind":"grpc","action":"fillText","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:11.727Z","seq":16,"component":"browser-library","event_kind":"grpc","action":"fillText","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:11.728Z","seq":17,"component":"browser-library","msg":"Strict mode is enabled, find Locator with id=password in page."}
+{"level":"info","time":"2026-11-28T15:08:11.750Z","seq":18,"component":"browser-library","event_kind":"grpc","action":"fillText","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:11.761Z","seq":19,"component":"browser-library","event_kind":"grpc","action":"click","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:11.762Z","seq":20,"component":"browser-library","msg":"Strict mode is enabled, find Locator with id=login-button in page."}
+{"level":"info","time":"2026-11-28T15:08:11.876Z","seq":21,"component":"browser-library","event_kind":"grpc","action":"click","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:11.886Z","seq":22,"component":"browser-library","event_kind":"grpc","action":"click","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:11.887Z","seq":23,"component":"browser-library","msg":"Strict mode is enabled, find Locator with id=add-to-cart-sauce-labs-backpack in page."}
+{"level":"info","time":"2026-11-28T15:08:12.056Z","seq":24,"component":"browser-library","event_kind":"grpc","action":"click","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:12.065Z","seq":25,"component":"browser-library","event_kind":"grpc","action":"getText","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:12.065Z","seq":26,"component":"browser-library","msg":"Strict mode is enabled, find Locator with css=.shopping_cart_badge in page."}
+{"level":"info","time":"2026-11-28T15:08:12.066Z","seq":27,"component":"browser-library","msg":"Getting text content with text type ROBOT_FRAMEWORK_BROWSER_NO_SET"}
+{"level":"info","time":"2026-11-28T15:08:12.066Z","seq":28,"component":"browser-library","msg":"Getting text content without text type"}
+{"level":"info","time":"2026-11-28T15:08:12.125Z","seq":29,"component":"browser-library","msg":"Locator was not an <input> or <textarea> element, falling back to innerText."}
+{"level":"info","time":"2026-11-28T15:08:12.132Z","seq":30,"component":"browser-library","msg":"Retrieved text for element css=.shopping_cart_badge containing '[\"1\"]' with text type ROBOT_FRAMEWORK_BROWSER_NO_SET"}
+{"level":"info","time":"2026-11-28T15:08:12.133Z","seq":31,"component":"browser-library","event_kind":"grpc","action":"getText","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:12.148Z","seq":32,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:12.152Z","seq":33,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:12.158Z","seq":34,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:12.159Z","seq":35,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:12.165Z","seq":36,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:12.166Z","seq":37,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:12.174Z","seq":38,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:12.174Z","seq":39,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:12.178Z","seq":40,"suite_id":"s1","suite_name":"Cart","component":"browser-library","msg":"Changed active context: context=181eb5ea-3871-49fe-9925-30de535e27f3"}
+{"level":"info","time":"2026-11-28T15:08:12.179Z","seq":41,"suite_id":"s1","suite_name":"Cart","component":"browser-library","msg":"Changing current active page: page=eebb99c4-fb80-49d8-aa7e-5ae708818080"}
+{"level":"info","time":"2026-11-28T15:08:12.179Z","seq":42,"suite_id":"s1","suite_name":"Cart","component":"browser-library","msg":"Changed active page"}
+{"level":"info","time":"2026-11-28T15:08:12.184Z","seq":43,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"closeContext","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:12.194Z","seq":44,"suite_id":"s1","suite_name":"Cart","component":"browser-library","msg":"Removed page=859f997e-8a34-4923-8dc4-655b0a5889ab from context=181eb5ea-3871-49fe-9925-30de535e27f3 page stack"}
+{"level":"info","time":"2026-11-28T15:08:12.197Z","seq":45,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"closeContext","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:12.213Z","seq":46,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:12.214Z","seq":47,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:12.226Z","seq":48,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"switchBrowser","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:12.226Z","seq":49,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"switchBrowser","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:12.241Z","seq":50,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"newPage","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:12.267Z","seq":51,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","msg":"currentBrowser: {\"_contextStack\":[],\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@8c14b2b519342bd424c09ec0cc10617b\"},\"name\":\"chromium\",\"id\":\"browser=4d41b656-7b38-475e-9ef2-86161cedbbcc\",\"headless\":true}"}
+{"level":"info","time":"2026-11-28T15:08:12.275Z","seq":52,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","msg":"Setting default timeout for context context=7f447233-3e1e-4cda-8c4e-9fbc4fba9597 to 10000"}
+{"level":"info","time":"2026-11-28T15:08:12.275Z","seq":53,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","msg":"Changed active context: context=7f447233-3e1e-4cda-8c4e-9fbc4fba9597"}
+{"level":"info","time":"2026-11-28T15:08:12.411Z","seq":54,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","msg":"Video path: undefined"}
+{"level":"info","time":"2026-11-28T15:08:12.411Z","seq":55,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","msg":"Changed active page"}
+{"level":"info","time":"2026-11-28T15:08:12.683Z","seq":56,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"newPage","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:12.690Z","seq":57,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"fillText","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:12.691Z","seq":58,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","msg":"Strict mode is enabled, find Locator with id=user-name in page."}
+{"level":"info","time":"2026-11-28T15:08:12.808Z","seq":59,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"fillText","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:12.814Z","seq":60,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"fillText","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:12.815Z","seq":61,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","msg":"Strict mode is enabled, find Locator with id=password in page."}
+{"level":"info","time":"2026-11-28T15:08:12.829Z","seq":62,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"fillText","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:12.836Z","seq":63,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"click","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:12.836Z","seq":64,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","msg":"Strict mode is enabled, find Locator with id=login-button in page."}
+{"level":"info","time":"2026-11-28T15:08:12.953Z","seq":65,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"click","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:12.961Z","seq":66,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"click","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:12.962Z","seq":67,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","msg":"Strict mode is enabled, find Locator with id=add-to-cart-sauce-labs-backpack in page."}
+{"level":"info","time":"2026-11-28T15:08:13.126Z","seq":68,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"click","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:13.136Z","seq":69,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"click","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:13.137Z","seq":70,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","msg":"Strict mode is enabled, find Locator with css=.shopping_cart_link in page."}
+{"level":"info","time":"2026-11-28T15:08:13.225Z","seq":71,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"click","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:13.236Z","seq":72,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"click","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:13.237Z","seq":73,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","msg":"Strict mode is enabled, find Locator with id=remove-sauce-labs-backpack in page."}
+{"level":"info","time":"2026-11-28T15:08:13.306Z","seq":74,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"click","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:13.314Z","seq":75,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"getElementCount","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:13.314Z","seq":76,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","msg":"Strict mode is disabled, return Locator: css=.shopping_cart_badge in page."}
+{"level":"info","time":"2026-11-28T15:08:13.318Z","seq":77,"suite_id":"s1","suite_name":"Cart","test_name":"Cart.TC-06 Remove Product From Cart","test_id":"s1-t2","component":"browser-library","event_kind":"grpc","action":"getElementCount","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:13.334Z","seq":78,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:13.341Z","seq":79,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:13.346Z","seq":80,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:13.347Z","seq":81,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:13.350Z","seq":82,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:13.350Z","seq":83,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:13.356Z","seq":84,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:13.357Z","seq":85,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:13.360Z","seq":86,"suite_id":"s1","suite_name":"Cart","component":"browser-library","msg":"Changed active context: context=7f447233-3e1e-4cda-8c4e-9fbc4fba9597"}
+{"level":"info","time":"2026-11-28T15:08:13.360Z","seq":87,"suite_id":"s1","suite_name":"Cart","component":"browser-library","msg":"Changing current active page: page=845e92b4-eac1-494d-97db-98ed984f2a90"}
+{"level":"info","time":"2026-11-28T15:08:13.361Z","seq":88,"suite_id":"s1","suite_name":"Cart","component":"browser-library","msg":"Changed active page"}
+{"level":"info","time":"2026-11-28T15:08:13.366Z","seq":89,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"closeContext","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:13.376Z","seq":90,"suite_id":"s1","suite_name":"Cart","component":"browser-library","msg":"Removed page=0d59cdef-5123-41b3-bc9b-064757bdaeba from context=7f447233-3e1e-4cda-8c4e-9fbc4fba9597 page stack"}
+{"level":"info","time":"2026-11-28T15:08:13.379Z","seq":91,"suite_id":"s1","suite_name":"Cart","component":"browser-library","event_kind":"grpc","action":"closeContext","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:13.399Z","seq":92,"component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:13.399Z","seq":93,"component":"browser-library","event_kind":"grpc","action":"getBrowserCatalog","status":"succeeded"}
+{"level":"info","time":"2026-11-28T15:08:13.540Z","seq":94,"component":"browser-library","event_kind":"grpc","action":"closeAllBrowsers","status":"started"}
+{"level":"info","time":"2026-11-28T15:08:13.842Z","seq":95,"component":"browser-library","event_kind":"grpc","action":"closeAllBrowsers","status":"succeeded"}

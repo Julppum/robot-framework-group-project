@@ -16,11 +16,24 @@ Login To Swag Labs
 
     Click    id=login-button
 
+Add Backpack To Cart
+    Click    id=add-to-cart-sauce-labs-backpack
+
 *** Test Cases ***
 TC-05 Add Product To Cart
     Login To Swag Labs
 
-    Click    id=add-to-cart-sauce-labs-backpack
+    Add Backpack To Cart
 
     Get Text    css=.shopping_cart_badge    ==    1
-    
+
+TC-06 Remove Product From Cart
+    Login To Swag Labs
+
+    Add Backpack To Cart
+
+    Click    css=.shopping_cart_link
+
+    Click    id=remove-sauce-labs-backpack
+
+    Get Element Count    css=.shopping_cart_badge    ==    0
