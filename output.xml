@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.14.4 on win32)" generated="2026-11-28T17:04:51.152672" rpa="false" schemaversion="5">
+<suite id="s1" name="Cart" source="C:\Users\botha\OneDrive - Laurea-ammattikorkeakoulu\Second Year Courses\Fundamentals of Testing\robot_test_project\robot-framework-group-project\tests\cart.robot">
+<test id="s1-t1" name="TC-05 Add Product To Cart" line="20">
+<kw name="Login To Swag Labs">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-11-28T17:04:52.832668" level="INFO">{"browser": "chromium", "headless": true, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\botha\\OneDrive - Laurea-ammattikorkeakoulu\\Second Year Courses\\Fundamentals of Testing\\robot_test_project\\robot-framework-group-project\\browser\\traces\\temp\\e3aab346-5497-4acb-b50f-0322a00b116d"}</msg>
+<msg time="2026-11-28T17:04:53.003393" level="INFO">Starting Browser process C:\Users\botha\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:22878</msg>
+<msg time="2026-11-28T17:04:58.961387" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":true,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\botha\\OneDrive - Laurea-ammattikorkeakoulu\\Second Year Courses\\Fundamentals of Testing\\robot_test_project\\robot-framework-group-project\\browser\\traces\\temp\\e3aab346-5497-4acb-b50f-0322a00b116d"}</msg>
+<arg>chromium</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-11-28T17:04:52.826907" elapsed="6.135123"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-11-28T17:05:02.565063" level="INFO">Successfully initialized new page object and opened url: https://www.saucedemo.com</msg>
+<msg time="2026-11-28T17:05:02.565204" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
+<arg>${URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-11-28T17:04:58.964399" elapsed="3.601643"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-28T17:05:02.568887" level="INFO">Fills the text 'standard_user' in the given field.</msg>
+<arg>id=user-name</arg>
+<arg>${USERNAME}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-28T17:05:02.566438" elapsed="0.253080"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-28T17:05:02.825329" level="INFO">Fills the text 'secret_sauce' in the given field.</msg>
+<arg>id=password</arg>
+<arg>${PASSWORD}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-28T17:05:02.820100" elapsed="0.051758"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-28T17:05:02.876274" level="INFO">Clicks the element 'id=login-button'.</msg>
+<arg>id=login-button</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-28T17:05:02.872567" elapsed="0.162507"/>
+</kw>
+<status status="PASS" start="2026-11-28T17:04:52.822035" elapsed="10.213993"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-28T17:05:03.044387" level="INFO">Clicks the element 'id=add-to-cart-sauce-labs-backpack'.</msg>
+<arg>id=add-to-cart-sauce-labs-backpack</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-28T17:05:03.040232" elapsed="0.256784"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-28T17:05:03.402657" level="INFO">Text: ['1']</msg>
+<arg>css=.shopping_cart_badge</arg>
+<arg>==</arg>
+<arg>1</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-28T17:05:03.298642" elapsed="0.104368"/>
+</kw>
+<msg time="2026-11-28T17:05:03.452724" level="INFO">Switching context to context=5174c15e-f3c7-41e1-9413-8eab5bb2d2b3 in CURRENT</msg>
+<msg time="2026-11-28T17:05:03.468628" level="INFO">Successfully changed active context: context=5174c15e-f3c7-41e1-9413-8eab5bb2d2b3</msg>
+<msg time="2026-11-28T17:05:03.500829" level="INFO">Successfully closed Context</msg>
+<status status="PASS" start="2026-11-28T17:04:52.819244" elapsed="10.585152"/>
+</test>
+<status status="PASS" start="2026-11-28T17:04:51.157863" elapsed="12.346618"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Cart" id="s1" pass="1" fail="0" skip="0">Cart</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

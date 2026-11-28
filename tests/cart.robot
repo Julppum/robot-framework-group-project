@@ -6,12 +6,21 @@ ${URL}         https://www.saucedemo.com
 ${USERNAME}    standard_user
 ${PASSWORD}    secret_sauce
 
+*** Keywords ***
+Login To Swag Labs
+    New Browser    chromium
+    New Page    ${URL}
+
+    Fill Text    id=user-name    ${USERNAME}
+    Fill Text    id=password     ${PASSWORD}
+
+    Click    id=login-button
+
 *** Test Cases ***
-TC-04 Product Sorting
-    Log    Product sorting test placeholder
-
 TC-05 Add Product To Cart
-    Log    Add to cart test placeholder
+    Login To Swag Labs
 
-TC-06 Remove Product From Cart
-    Log    Remove from cart test placeholder
+    Click    id=add-to-cart-sauce-labs-backpack
+
+    Get Text    css=.shopping_cart_badge    ==    1
+    
