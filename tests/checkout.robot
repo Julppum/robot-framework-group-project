@@ -50,16 +50,17 @@ Fill Checkout Information
 Continue Checkout
     Click Button    id:continue
     
-
 Finish Checkout Process
     Wait Until Element Is Visible    id:finish
     Click Button    id:finish
 
 Logout
     Click Button    id:react-burger-menu-btn
-    Click Element    id:logout_sidebar
+    Wait Until Element Is Visible    css=[data-test="logout-sidebar-link"]
+    Click Element    css=[data-test="logout-sidebar-link"]
 
 *** Test Cases ***
+
 TC-07 Successful Checkout
     Login
     Page Should Contain    Products
@@ -94,7 +95,19 @@ TC-08 Unsuccessful Checkout
     Start Checkout
     Page Should Contain    Checkout: Your Information
 
-    Fill Checkout Information    ${INVALID_CHECKOUT}[firstName]    ${INVALID_CHECKOUT}[lastName]    ${INVALID_CHECKOUT}[postalCode]
+    Fill Checkout Information
+    ...    ${INVALID_CHECKOUT}[firstName]
+    ...    ${INVALID_CHECKOUT}[lastName]
+    ...    ${INVALID_CHECKOUT}[postalCode]
+    
     Continue Checkout
     Page Should Contain Element    css=[data-test="error"]
+
+TC-10 Successful Logout
+    Login
+    Page Should Contain    Products
+
+    Logout
+
+    Element Should Be Visible    id:login-button
     
