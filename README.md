@@ -10,7 +10,7 @@ Fundamentals of Functional Testing
 | Member | Responsibility |
 |----------|-------------|
 | Person 1 | Login & Test Data |
-| Person 2 | Products & Cart |
+| Emma Botha-Sola | Products & Cart |
 | Person 3 | Checkout & Documentation |
 
 ---
@@ -156,6 +156,14 @@ tests/cart.robot
 - Cart assertions
 - Cart reusable keywords
 - Verify execution results
+
+**Test Results**
+TC-04 Product Sorting:	Passed
+TC-05 Add Product to Cart: Passed
+TC-06 Remove Product From Cart: Passed
+
+Execution Summary:
+3 tests, 3 passed, 0 failed
 
 ---
 
