@@ -212,47 +212,6 @@ ${INVALID_PASSWORD}   secret_sauce
 
 ---
 
-# Installation
-
-## Install Python
-
-Verify installation:
-
-```bash
-python --version
-```
-
----
-
-## Install Robot Framework
-
-```bash
-pip install robotframework
-```
-
----
-
-## Install SeleniumLibrary
-
-```bash
-pip install robotframework-seleniumlibrary
-```
-
----
-
-## Install Browser Driver (Optional)
-
-Google Chrome must be installed on your system.
-
-Most modern Selenium versions automatically manage the required browser driver.
-
-If you encounter driver-related issues, you can install a driver manager manually:
-
-```bash
-pip install webdriver-manager
-```
----
-
 # Execute Tests
 
 Run all tests:
