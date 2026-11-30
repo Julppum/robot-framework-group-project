@@ -70,9 +70,9 @@ robot-project/
 ├── tests/
 │   ├── login.robot
 │   ├── cart.robot
-│   └── checkout.robot
-│   └── productpage.robot
-│   └── search.robot
+│   │── checkout.robot
+│   │── productpage.robot
+│   │── search.robot
 │
 ├── resources/
 │   └── common_keywords.robot
