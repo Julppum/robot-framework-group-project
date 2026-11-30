@@ -54,6 +54,10 @@ TC-06 Remove Product From Cart
 
     Click Element    css:.shopping_cart_link
 
+    Wait Until Element Is Visible
+    ...    id:remove-sauce-labs-backpack
+    ...    10s
+
     Click Button    id:remove-sauce-labs-backpack
 
     Page Should Not Contain Element
