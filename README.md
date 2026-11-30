@@ -71,6 +71,8 @@ robot-project/
 │   ├── login.robot
 │   ├── cart.robot
 │   └── checkout.robot
+│   └── productpage.robot
+│   └── search.robot
 │
 ├── resources/
 │   └── common_keywords.robot
@@ -79,9 +81,11 @@ robot-project/
 │   └── testdata.robot
 │
 ├── results/
+│    └── .gitkeep
 │
 ├── README.md
 │
+├── .gitignore
 └── requirements.txt
 ```
 
@@ -233,6 +237,7 @@ ${INVALID_PASSWORD}   secret_sauce
 - Chrome Browser
 - GitHub
 - Visual Studio Code
+- Copilot was used to aid us through installation of testing tools, error handling and making sure the tests are done right
 
 ---
 
@@ -322,12 +327,12 @@ Execution Summary:
 
 | Test Case | Status |
 |------------|---------|
-| TC-04 Product Sorting | Pending |
-| TC-05 Add Product To Cart | Pending |
-| TC-06 Remove Product From Cart | Pending |
+| TC-04 Product Sorting | Passed |
+| TC-05 Add Product To Cart | Passed |
+| TC-06 Remove Product From Cart | Passed |
 
 Execution Summary:
-3 tests,  passed,  failed
+3 tests, 3 passed, 0 failed
 ---
 
 ## Checkout Tests
@@ -352,6 +357,7 @@ Branches:
 julia-feature-login-robot
 mergen-jalkeen-saa-poistaa
 feature-cart-robot
+feature-cart-robot-selenium
 marika-test-branch
 ```
 
