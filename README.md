@@ -62,35 +62,6 @@ Out of scope:
 
 ---
 
-# Project Structure
-
-```text
-robot-project/
-│
-├── tests/
-│   ├── login.robot
-│   ├── cart.robot
-│   │── checkout.robot
-│   │── productpage.robot
-│   │── search.robot
-│
-├── resources/
-│   └── common_keywords.robot
-│
-├── variables/
-│   └── testdata.robot
-│
-├── results/
-│    └── .gitkeep
-│
-├── README.md
-│
-├── .gitignore
-└── requirements.txt
-```
-
----
-
 # Automated Test Cases
 
 | ID | Test Case | Type |
