@@ -9,9 +9,9 @@ Fundamentals of Functional Testing
 
 | Member | Responsibility |
 |----------|-------------|
-| Person 1 | Login & Test Data |
+| Julia Kalliokorpi | Login & Test Data |
 | Emma Botha-Sola | Products & Cart |
-| Person 3 | Checkout & Documentation |
+| Marika Siltakoski | Checkout & Logout |
 
 ---
 
@@ -98,7 +98,7 @@ robot-project/
 | TC-06 | Remove Product From Cart | Positive |
 | TC-07 | Successful Checkout | Positive |
 | TC-08 | Unsuccessful Checkout | Negative |
-| TC-10 | Logout | Positive |
+| TC-10 | Successful Logout | Positive |
 
 ---
 
@@ -126,13 +126,6 @@ variables/testdata.robot
 - Implement login assertions
 - Verify execution results
 
-
-**Test Results**
-TC-01 Successful Login:	Passed
-TC-02 Invalid Login_	Passed
-Execution Summary:
-2 tests, 2 passed, 0 failed
-
 ---
 
 ## Emma – Products & Cart
@@ -157,14 +150,6 @@ tests/cart.robot
 - Cart reusable keywords
 - Verify execution results
 
-**Test Results**
-TC-04 Product Sorting:	Passed
-TC-05 Add Product to Cart: Passed
-TC-06 Remove Product From Cart: Passed
-
-Execution Summary:
-3 tests, 3 passed, 0 failed
-
 ---
 
 ## Marika – Checkout & Documentation
@@ -174,13 +159,14 @@ Execution Summary:
 ```text
 tests/checkout.robot
 README.md
+.gitignore
 ```
 
 ### Test Cases
 
 - TC-07 Successful Checkout
 - TC-08 Unsuccessful Checkout
-- TC-10 Logout
+- TC-10 Successful Logout
 
 ### Responsibilities
 
@@ -188,7 +174,6 @@ README.md
 - Checkout validation
 - Logout automation
 - Documentation
-- Final result reporting
 
 ---
 
@@ -279,16 +264,17 @@ pip install robotframework-seleniumlibrary
 
 ---
 
-## Install Browser Driver
+## Install Browser Driver (Optional)
 
-Example:
+Google Chrome must be installed on your system.
+
+Most modern Selenium versions automatically manage the required browser driver.
+
+If you encounter driver-related issues, you can install a driver manager manually:
 
 ```bash
 pip install webdriver-manager
 ```
-
-or download the required browser driver manually.
-
 ---
 
 # Execute Tests
@@ -305,10 +291,15 @@ Save results into results folder:
 robot -d results tests/
 ```
 
-Run a specific test suite:
+Run a specific test suite and save result into the results folder:
 
 ```bash
-robot tests/login.robot
+robot -d results tests/<file-name>.robot
+```
+
+Example:
+```bash
+robot -d results tests/login.robot
 ```
 
 ---
@@ -322,6 +313,9 @@ robot tests/login.robot
 | TC-01 Successful Login | Passed |
 | TC-02 Invalid Login | Passed |
 
+Execution Summary:
+2 tests, 2 passed, 0 failed
+
 ---
 
 ## Cart Tests
@@ -332,16 +326,20 @@ robot tests/login.robot
 | TC-05 Add Product To Cart | Pending |
 | TC-06 Remove Product From Cart | Pending |
 
+Execution Summary:
+3 tests,  passed,  failed
 ---
 
 ## Checkout Tests
 
 | Test Case | Status |
 |------------|---------|
-| TC-07 Successful Checkout | Pending |
-| TC-08 Unsuccessful Checkout | Pending |
-| TC-10 Logout | Pending |
+| TC-07 Successful Checkout | Passed |
+| TC-08 Unsuccessful Checkout | Passed |
+| TC-10 Logout | Passed |
 
+Execution Summary:
+3 tests, 3 passed, 0 failed
 ---
 
 # GitHub Collaboration
@@ -351,9 +349,10 @@ Each participant worked using their own feature branch.
 Branches:
 
 ```text
-feature-login-robot
+julia-feature-login-robot
+mergen-jalkeen-saa-poistaa
 feature-cart-robot
-feature-checkout-robot
+marika-test-branch
 ```
 
 Workflow:
