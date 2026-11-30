@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.14.4 on win32)" generated="2026-11-30T18:45:06.059010" rpa="false" schemaversion="5">
+<suite id="s1" name="Cart" source="C:\Users\botha\OneDrive - Laurea-ammattikorkeakoulu\Second Year Courses\Fundamentals of Testing\robot_testing_project_new\robot-framework-group-project\tests\cart.robot">
+<test id="s1-t1" name="TC-04 Product Sorting" line="23">
+<kw name="Login To Swag Labs">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:07.049921" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-11-30T18:45:07.049558" elapsed="9.395503"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-11-30T18:45:16.445571" elapsed="0.088249"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:16.538961" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T18:45:16.534226" elapsed="0.360068"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:16.895747" level="INFO">Typing text 'secret_sauce' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T18:45:16.895034" elapsed="0.428793"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:17.325002" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T18:45:17.324269" elapsed="0.255189"/>
+</kw>
+<status status="PASS" start="2026-11-30T18:45:07.047781" elapsed="10.531976"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:17.581182" level="INFO">Selecting options from selection list 'css:.product_sort_container' by value hilo.</msg>
+<arg>css:.product_sort_container</arg>
+<arg>hilo</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2026-11-30T18:45:17.580504" elapsed="0.266640"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:17.899743" level="INFO">${firstPrice} = $49.99</msg>
+<var>${firstPrice}</var>
+<arg>xpath=(//div[@class="inventory_item_price"])[1]</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T18:45:17.848201" elapsed="0.051630"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${firstPrice}</arg>
+<arg>$49.99</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-11-30T18:45:17.900555" elapsed="0.002256"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-30T18:45:17.903439" elapsed="2.592661"/>
+</kw>
+<status status="PASS" start="2026-11-30T18:45:07.046205" elapsed="13.450412"/>
+</test>
+<test id="s1-t2" name="TC-05 Add Product To Cart" line="34">
+<kw name="Login To Swag Labs">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:20.499412" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-11-30T18:45:20.499119" elapsed="2.106620"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-11-30T18:45:22.606086" elapsed="0.073428"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:22.685294" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T18:45:22.680350" elapsed="0.297236"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:22.978365" level="INFO">Typing text 'secret_sauce' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T18:45:22.977901" elapsed="0.152024"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:23.130746" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T18:45:23.130259" elapsed="0.162387"/>
+</kw>
+<status status="PASS" start="2026-11-30T18:45:20.498419" elapsed="2.794443"/>
+</kw>
+<kw name="Add Backpack To Cart">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:23.295012" level="INFO">Clicking button 'id:add-to-cart-sauce-labs-backpack'.</msg>
+<arg>id:add-to-cart-sauce-labs-backpack</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T18:45:23.294395" elapsed="0.252200"/>
+</kw>
+<status status="PASS" start="2026-11-30T18:45:23.293622" elapsed="0.253165"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:23.547854" level="INFO">Verifying element 'css:.shopping_cart_badge' contains exact text '1'.</msg>
+<arg>css:.shopping_cart_badge</arg>
+<arg>1</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-11-30T18:45:23.547304" elapsed="0.041859"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-30T18:45:23.589861" elapsed="2.443337"/>
+</kw>
+<status status="PASS" start="2026-11-30T18:45:20.497615" elapsed="5.536037"/>
+</test>
+<test id="s1-t3" name="TC-06 Remove Product From Cart" line="45">
+<kw name="Login To Swag Labs">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:26.036131" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-11-30T18:45:26.035841" elapsed="1.908965"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-11-30T18:45:27.945202" elapsed="0.066119"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:28.015752" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T18:45:28.012144" elapsed="0.263575"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:28.276456" level="INFO">Typing text 'secret_sauce' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T18:45:28.276052" elapsed="0.140948"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:28.417793" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T18:45:28.417331" elapsed="0.136654"/>
+</kw>
+<status status="PASS" start="2026-11-30T18:45:26.035172" elapsed="2.519053"/>
+</kw>
+<kw name="Add Backpack To Cart">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:28.556083" level="INFO">Clicking button 'id:add-to-cart-sauce-labs-backpack'.</msg>
+<arg>id:add-to-cart-sauce-labs-backpack</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T18:45:28.555567" elapsed="0.232936"/>
+</kw>
+<status status="PASS" start="2026-11-30T18:45:28.554952" elapsed="0.233826"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:28.790063" level="INFO">Clicking element 'css:.shopping_cart_link'.</msg>
+<arg>css:.shopping_cart_link</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T18:45:28.789398" elapsed="0.121784"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:28.913836" level="INFO">Clicking button 'id:remove-sauce-labs-backpack'.</msg>
+<arg>id:remove-sauce-labs-backpack</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T18:45:28.913152" elapsed="0.136091"/>
+</kw>
+<kw name="Page Should Not Contain Element" owner="SeleniumLibrary">
+<msg time="2026-11-30T18:45:29.064670" level="INFO">Current page does not contain element 'css:.shopping_cart_badge'.</msg>
+<arg>css:.shopping_cart_badge</arg>
+<doc>Verifies that element ``locator`` is not found on the current page.</doc>
+<status status="PASS" start="2026-11-30T18:45:29.049952" elapsed="0.014918"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-30T18:45:29.065431" elapsed="2.438872"/>
+</kw>
+<status status="PASS" start="2026-11-30T18:45:26.034443" elapsed="5.470370"/>
+</test>
+<status status="PASS" start="2026-11-30T18:45:06.063169" elapsed="25.442976"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Cart" id="s1" pass="3" fail="0" skip="0">Cart</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
