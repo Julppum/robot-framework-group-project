@@ -7,6 +7,7 @@ ${USERNAME}    standard_user
 ${PASSWORD}    secret_sauce
 
 *** Keywords ***
+
 Login To Swag Labs
     Open Browser    ${URL}    chrome
     Maximize Browser Window
@@ -15,6 +16,10 @@ Login To Swag Labs
     Input Text    id:password     ${PASSWORD}
 
     Click Button    id:login-button
+
+    Wait Until Element Is Visible
+    ...    css:.product_sort_container
+    ...    10s
 
 Add Backpack To Cart
     Click Button    id:add-to-cart-sauce-labs-backpack
