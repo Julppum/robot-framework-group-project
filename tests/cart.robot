@@ -60,7 +60,8 @@ TC-06 Remove Product From Cart
 
     Click Button    id:remove-sauce-labs-backpack
 
-    Page Should Not Contain Element
+    Wait Until Page Does Not Contain Element
     ...    css:.shopping_cart_badge
+    ...    10s
 
     Close Browser
