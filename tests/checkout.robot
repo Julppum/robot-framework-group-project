@@ -1,12 +1,11 @@
 *** Settings ***
-Library     SeleniumLibrary
-Suite Setup    Configure Screenshots
+Library    SeleniumLibrary
 Test Teardown    Close Browser
 
 *** Variables ***
-${URL}      https://www.saucedemo.com
-${VALID_USER}     standard_user
-${VALID_PASSWORD}     secret_sauce
+${URL}               https://www.saucedemo.com
+${VALID_USER}        standard_user
+${VALID_PASSWORD}    secret_sauce
 
 &{VALID_CHECKOUT}
 ...    firstName=Valid
@@ -20,59 +19,76 @@ ${VALID_PASSWORD}     secret_sauce
 
 *** Keywords ***
 
-Configure Screenshots
-    Set Screenshot Directory    results/screenshots
-
 Login
-    Open Browser    ${URL}  Chrome
+    Open Browser    ${URL}    Chrome
     Maximize Browser Window
-    Input Text      id:user-name    ${VALID_USER}
-    Input Text      id:password     ${VALID_PASSWORD}
+
+    Input Text    id:user-name    ${VALID_USER}
+    Input Text    id:password     ${VALID_PASSWORD}
+
     Click Button    id:login-button
 
-Add Backpack to Cart
+    Wait Until Element Is Visible
+    ...    css=.inventory_list
+    ...    timeout=10s
+
+Add Backpack To Cart
     Click Button    id:add-to-cart-sauce-labs-backpack
 
 Open Cart
-    Click Element   id:shopping_cart_container
-    Wait Until Element Is Visible    id:checkout
+    Click Element    css=.shopping_cart_link
 
-Start Checkout      
+    Wait Until Element Is Visible
+    ...    id:checkout
+    ...    timeout=10s
+
+Start Checkout
     Click Button    id:checkout
-    Sleep    2s
-    Capture Page Screenshot
-    Wait Until Page Contains Element    id:first-name
+
+    Wait Until Element Is Visible
+    ...    id:first-name
+    ...    timeout=10s
 
 Fill Checkout Information
-    [Arguments]     ${firstName}     ${lastName}     ${postalCode}
-    Input Text      id:first-name   ${firstName}  
-    Input Text      id:last-name    ${lastName}
-    Input Text      id:postal-code  ${postalCode}
-    
+    [Arguments]    ${firstName}    ${lastName}    ${postalCode}
+
+    Input Text    id:first-name    ${firstName}
+    Input Text    id:last-name     ${lastName}
+    Input Text    id:postal-code   ${postalCode}
+
 Continue Checkout
     Click Button    id:continue
-    
+
 Finish Checkout Process
-    Wait Until Element Is Visible    id:finish
+    Wait Until Element Is Visible
+    ...    id:finish
+    ...    timeout=10s
+
     Click Button    id:finish
 
 Logout
-    Click Button    id:react-burger-menu-btn
-    Wait Until Element Is Visible    css=[data-test="logout-sidebar-link"]
-    Click Element    css=[data-test="logout-sidebar-link"]
+    Click Element    id:react-burger-menu-btn
+
+    Wait Until Element Is Visible
+    ...    id:logout_sidebar_link
+    ...    timeout=10s
+
+    Click Element    id:logout_sidebar_link
+
+    Wait Until Element Is Visible
+    ...    id:user-name
+    ...    timeout=10s
 
 *** Test Cases ***
 
 TC-07 Successful Checkout
     Login
-    Page Should Contain    Products
 
-    Add Backpack to Cart
+    Add Backpack To Cart
+
     Open Cart
-    Page Should Contain    Your Cart
 
     Start Checkout
-    Page Should Contain    Checkout: Your Information
 
     Fill Checkout Information
     ...    ${VALID_CHECKOUT}[firstName]
@@ -80,37 +96,43 @@ TC-07 Successful Checkout
     ...    ${VALID_CHECKOUT}[postalCode]
 
     Continue Checkout
-    Wait Until Page Contains Element    id:checkout_summary_container
 
-    Page Should Contain    Checkout: Overview
-    
     Finish Checkout Process
 
+    Page Should Contain
+    ...    Thank you for your order!
 
 TC-08 Unsuccessful Checkout
     Login
-    Page Should Contain    Products
 
-    Add Backpack to Cart
+    Add Backpack To Cart
+
     Open Cart
-    Page Should Contain    Your Cart
 
     Start Checkout
-    Page Should Contain    Checkout: Your Information
 
     Fill Checkout Information
     ...    ${INVALID_CHECKOUT}[firstName]
     ...    ${INVALID_CHECKOUT}[lastName]
     ...    ${INVALID_CHECKOUT}[postalCode]
-    
+
     Continue Checkout
-    Page Should Contain Element    css=[data-test="error"]
-    
+
+    Wait Until Element Is Visible
+    ...    css=[data-test="error"]
+    ...    timeout=10s
+
+    Element Should Contain
+    ...    css=[data-test="error"]
+    ...    Error: First Name is required
 
 TC-10 Successful Logout
     Login
-    Page Should Contain    Products
 
     Logout
 
-    Location Should Be    https://www.saucedemo.com/
+    Page Should Contain Element
+    ...    id:user-name
+
+    Page Should Contain Element
+    ...    id:login-button
