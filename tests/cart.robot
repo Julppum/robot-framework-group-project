@@ -1,5 +1,5 @@
 *** Settings ***
-Library    Browser
+Library    SeleniumLibrary
 
 *** Variables ***
 ${URL}         https://www.saucedemo.com
@@ -8,43 +8,50 @@ ${PASSWORD}    secret_sauce
 
 *** Keywords ***
 Login To Swag Labs
-    New Browser    chromium
-    New Page    ${URL}
+    Open Browser    ${URL}    chrome
+    Maximize Browser Window
 
-    Fill Text    id=user-name    ${USERNAME}
-    Fill Text    id=password     ${PASSWORD}
+    Input Text    id:user-name    ${USERNAME}
+    Input Text    id:password     ${PASSWORD}
 
-    Click    id=login-button
+    Click Button    id:login-button
 
 Add Backpack To Cart
-    Click    id=add-to-cart-sauce-labs-backpack
+    Click Button    id:add-to-cart-sauce-labs-backpack
 
 *** Test Cases ***
-
 TC-04 Product Sorting
     Login To Swag Labs
 
-    Select Options By    css=.product_sort_container    value    hilo
+    Select From List By Value    css:.product_sort_container    hilo
 
     ${firstPrice}=    Get Text    xpath=(//div[@class="inventory_item_price"])[1]
 
-    Log    First price after sorting: ${firstPrice}    
+    Should Be Equal    ${firstPrice}    $49.99
+
+    Close Browser
 
 TC-05 Add Product To Cart
     Login To Swag Labs
 
     Add Backpack To Cart
 
-    Get Text    css=.shopping_cart_badge    ==    1
+    Element Text Should Be
+    ...    css:.shopping_cart_badge
+    ...    1
+
+    Close Browser
 
 TC-06 Remove Product From Cart
     Login To Swag Labs
 
     Add Backpack To Cart
 
-    Click    css=.shopping_cart_link
+    Click Element    css:.shopping_cart_link
 
-    Click    id=remove-sauce-labs-backpack
+    Click Button    id:remove-sauce-labs-backpack
 
-    Get Element Count    css=.shopping_cart_badge    ==    0
+    Page Should Not Contain Element
+    ...    css:.shopping_cart_badge
 
+    Close Browser
