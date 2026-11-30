@@ -39,6 +39,8 @@ Open Cart
 
 Start Checkout      
     Click Button    id:checkout
+    Sleep    2s
+    Capture Page Screenshot
     Wait Until Page Contains Element    id:first-name
 
 Fill Checkout Information
@@ -84,6 +86,7 @@ TC-07 Successful Checkout
     
     Finish Checkout Process
 
+
 TC-08 Unsuccessful Checkout
     Login
     Page Should Contain    Products
@@ -102,6 +105,7 @@ TC-08 Unsuccessful Checkout
     
     Continue Checkout
     Page Should Contain Element    css=[data-test="error"]
+    
 
 TC-10 Successful Logout
     Login
@@ -109,5 +113,4 @@ TC-10 Successful Logout
 
     Logout
 
-    Element Should Be Visible    id:login-button
-    
+    Location Should Be    https://www.saucedemo.com/
