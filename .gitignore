@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+
+# Robot Framework reports
+log.html
+output.xml
+report.html
+
+#Result folder
+results/*
+!results/.gitkeep
+
+# Selenium screenshots
+selenium-screenshot-*.png
+
+# Python cache
+__pycache__/
+*.pyc
