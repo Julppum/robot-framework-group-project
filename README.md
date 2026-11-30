@@ -387,42 +387,55 @@ Workflow:
 The project demonstrates successful automation of selected Swag Labs functional test cases using Robot Framework while applying reusable keywords, variables, assertions and collaborative version control practices.
 
 
-# Test Execution Results
-First Test Run
-The Robot Framework test suite was executed after merging all team members' contributions into the main branch.
-Results
-Metric	Result
-Total Tests	8
-Passed	3
-Failed	5
-Success Rate	37.5%
+## Test Execution Results
 
-## Passed Test Cases
+### First Test Run
+
+The Robot Framework test suite was executed after merging all team members' contributions into the main branch.
+
+#### Results
+
+| Metric | Result |
+|----------|----------|
+| Total Tests | 8 |
+| Passed | 3 |
+| Failed | 5 |
+| Success Rate | 37.5% |
+
+#### Passed Test Cases
 
 - TC-01 Successful Login
 - TC-02 Invalid Login
 - TC-05 Add Product To Cart
-Failed Test Cases
+
+#### Failed Test Cases
 
 - TC-04 Product Sorting
 - TC-06 Remove Product From Cart
 - TC-07 Successful Checkout
 - TC-08 Unsuccessful Checkout
 - TC-10 Successful Logout
-## Analysis
+
+#### Analysis
+
 The first execution identified several issues related to element locators, page navigation, and synchronization between Selenium and the application's user interface. Based on these findings, the affected test cases were reviewed and corrected before the second execution round.
 
+---
 
-## Second Test Run
+### Second Test Run
+
 After implementing fixes and improvements, the Robot Framework test suite was executed again using the latest version of the main branch.
-Results
-Metric	Result
-Total Tests	8
-Passed	7
-Failed	1
-Success Rate	87.5%
 
-## Passed Test Cases
+#### Results
+
+| Metric | Result |
+|----------|----------|
+| Total Tests | 8 |
+| Passed | 7 |
+| Failed | 1 |
+| Success Rate | 87.5% |
+
+#### Passed Test Cases
 
 - TC-01 Successful Login
 - TC-02 Invalid Login
@@ -431,15 +444,50 @@ Success Rate	87.5%
 - TC-07 Successful Checkout
 - TC-08 Unsuccessful Checkout
 - TC-10 Successful Logout
-Remaining Failed Test
+
+#### Remaining Failed Test
 
 - TC-06 Remove Product From Cart
-Error
+
+#### Error
+
+```text
 StaleElementReferenceException
-## Technical Analysis
-The test fails after removing an item from the shopping cart. During execution, Selenium attempts to access an element reference that is no longer valid because the page DOM has been updated following the removal action.
-This type of failure is commonly associated with synchronization issues between the test script and dynamic page updates. The application updates the cart contents successfully, but the test attempts to interact with a previously located element after its underlying DOM reference has changed.
+```
 
+#### Technical Analysis
 
-# Overall Evaluation
-The second test execution demonstrated significant improvement compared to the initial test run. The number of successful test cases increased from 3 to 7 out of 8 tests. Login, sorting, checkout, and logout functionalities were successfully validated. The only remaining issue is related to the cart item removal scenario and appears to be caused by a Selenium synchronization issue after a dynamic page update.
+The failure occurs after an item is removed from the shopping cart. Selenium attempts to access an element reference that has become invalid after the page DOM is updated following the removal action.
+
+This issue is commonly associated with synchronization problems between the automated test and dynamically updated page content. The application appears to update the cart successfully, but the test attempts to interact with or validate an element that has already been replaced or refreshed within the DOM structure.
+
+#### Root Cause Assessment
+
+The remaining failure is most likely caused by one of the following factors:
+
+- Missing synchronization after the removal action.
+- Validation executed before the user interface has completed its update.
+- Reuse of an element reference collected before the DOM refresh.
+- Dynamic content update causing Selenium to lose access to the original DOM element.
+
+The issue appears to be related to test implementation and synchronization rather than a functional defect in the SauceDemo application itself.
+
+---
+
+### Overall Evaluation
+
+The second execution demonstrated significant improvement compared to the initial test run. The number of successful test cases increased from 3 to 7 out of 8 tests.
+
+The following functional areas were successfully validated:
+
+- User Login
+- Invalid Login Handling
+- Product Sorting
+- Add Product to Cart
+- Successful Checkout
+- Unsuccessful Checkout Validation
+- User Logout
+
+The only remaining issue is related to the product removal scenario and appears to be caused by a Selenium synchronization issue after a dynamic page update.
+
+Overall, the Robot Framework automation solution is functioning correctly in most scenarios, and the majority of issues identified during the first execution round were successfully resolved through iterative testing and refinement.
